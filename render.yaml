@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: readtechlms-asr
+    env: docker
+    plan: free
+    autoDeploy: true
+    healthCheckPath: /health
+    envVars:
+      - key: HF_MODEL_ID
+        value: openai/whisper-tiny.en
+      - key: MAX_UPLOAD_MB
+        value: "30"

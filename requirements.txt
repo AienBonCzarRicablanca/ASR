@@ -1,0 +1,8 @@
+flask==3.0.3
+gunicorn==22.0.0
+numpy==1.26.4
+soundfile==0.12.1
+torch
+transformers==4.44.2
+jiwer==3.0.4
+sentencepiece==0.2.0
